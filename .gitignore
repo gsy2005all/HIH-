@@ -1,0 +1,36 @@
+# ============ 依赖目录(体积大, 可重新安装, 不上传) ============
+Game_Frontend/node_modules/
+Game_Frontend/dist/
+Game_Frontend/dist-electron/
+
+# ============ Go 编译产物 ============
+Game_GoBackend/wa-server.exe
+Game_GoBackend/bin/
+*.exe
+*.exe~
+
+# ============ 数据库文件(运行时生成, 含测试账号数据) ============
+Game_GoBackend/data/*.db
+Game_GoBackend/data/*.db-journal
+Game_GoBackend/data/*.db-wal
+Game_GoBackend/data/*.db-shm
+
+# ============ 运行日志 ============
+*.log
+backend-build.log
+backend-run.log
+frontend-dev.log
+
+# ============ IDE / 编辑器 ============
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============ 系统 ============
+.DS_Store
+Thumbs.db
+
+# ============ 不上传老的 Java 后端(仅本地参考) ============
+Game_backend/

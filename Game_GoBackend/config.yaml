@@ -1,0 +1,26 @@
+# 枭塔外贸远征 - Go 后端配置
+# 环境变量可覆盖: 前缀 WA_, 下划线分隔, 如 WA_SERVER_PORT / WA_DB_PATH / WA_AUTH_ACCESS_TOKEN_TTL
+
+server:
+  port: 8080                 # 对齐前端 vite 代理 target http://localhost:8080
+  mode: debug                # debug / release / test
+  read_timeout: 15s
+  write_timeout: 15s
+
+db:
+  path: ./data/app.db        # SQLite 文件路径
+  max_open_conns: 10
+  max_idle_conns: 5
+  conn_max_lifetime: 1h
+  log_level: warn            # silent / error / warn / info
+
+auth:
+  access_token_ttl: 30m      # 对齐 Java accessTtl 默认 30 分钟
+  refresh_token_ttl: 168h    # 7 天
+
+cors:
+  allow_origins:
+    - "*"
+
+realtime:
+  enabled: true              # Socket.IO 实时房间层开关

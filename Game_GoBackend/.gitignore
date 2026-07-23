@@ -1,0 +1,24 @@
+# 编译产物
+/wa-server.exe
+/bin/
+*.exe
+*.exe~
+
+# SQLite 数据文件
+/data/*.db
+/data/*.db-journal
+/data/*.db-wal
+/data/*.db-shm
+
+# 本地运行日志
+*.log
+server-run.log
+backend-run.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Go
+vendor/

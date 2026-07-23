@@ -1,0 +1,62 @@
+// ============================================================
+// Element Plus 主题覆盖
+// 让所有 EP 组件自动继承瑞士水疗调色板
+// ============================================================
+
+:root {
+  // 主色 = 黄铜金
+  --el-color-primary:            var(--color-accent);
+  --el-color-primary-light-3:    var(--color-accent-hover);
+  --el-color-primary-light-5:    rgba(196 169 98 / 0.5);
+  --el-color-primary-light-7:    rgba(196 169 98 / 0.3);
+  --el-color-primary-light-8:    var(--color-accent-muted);
+  --el-color-primary-light-9:    rgba(196 169 98 / 0.08);
+  --el-color-primary-dark-2:     #a68e4d;
+
+  // 语义色
+  --el-color-success:            var(--color-success);
+  --el-color-warning:            var(--color-warning);
+  --el-color-danger:             var(--color-danger);
+  --el-color-info:               var(--color-info);
+
+  // 背景
+  --el-bg-color:                 var(--color-bg-elevated);
+  --el-bg-color-overlay:         var(--color-bg-overlay);
+  --el-border-color:             var(--color-border-default);
+  --el-border-color-light:       var(--color-border-subtle);
+  --el-border-color-lighter:     var(--color-border-subtle);
+
+  // 文字
+  --el-text-color-primary:       var(--color-text-primary);
+  --el-text-color-regular:       var(--color-text-secondary);
+  --el-text-color-secondary:     var(--color-text-tertiary);
+  --el-text-color-placeholder:   var(--color-text-disabled);
+
+  // 字体
+  --el-font-family:              var(--font-family);
+
+  // 圆角
+  --el-border-radius-base:       var(--radius-md);
+  --el-border-radius-small:      var(--radius-sm);
+  --el-border-radius-round:      var(--radius-full);
+
+  // 输入框
+  --el-input-bg-color:           var(--color-surface-01);
+  --el-input-border-color:       var(--color-border-default);
+  --el-input-hover-border-color: var(--color-border-strong);
+  --el-input-focus-border-color: var(--color-accent);
+
+  // 禁用态
+  --el-disabled-bg-color:        var(--color-surface-01);
+  --el-disabled-text-color:      var(--color-text-disabled);
+  --el-disabled-border-color:    var(--color-border-subtle);
+
+  // 遮罩
+  --el-overlay-color:            rgba(0 0 0 / 0.65);
+  --el-overlay-color-light:      rgba(0 0 0 / 0.4);
+
+  // 填充色
+  --el-fill-color:               var(--color-surface-02);
+  --el-fill-color-light:         var(--color-surface-01);
+  --el-fill-color-blank:         transparent;
+}
